@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "scdi",
+  "version": "${version}",
+  "name": "Combat Disabled Items",
+  "description": "Disables combat-relevant items (fireworks, wind charges, elytra, custom items) while a player is PvP-tagged.",
+  "authors": ["sacdj"],
+  "contact": {
+    "homepage": "https://github.com/sacdj1/combat-disabled-items",
+    "sources": "https://github.com/sacdj1/combat-disabled-items-fabric-1.21.11",
+    "issues": "https://github.com/sacdj1/combat-disabled-items-fabric-1.21.11/issues"
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.sacdj.scdi.ScdiMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
